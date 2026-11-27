@@ -1,0 +1,15 @@
+{
+  "name": "rate-my-human-one-line-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The one line this AI coding agent would leave about its human on a rating site.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node main.ts",
+    "dev": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
